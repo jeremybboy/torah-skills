@@ -57,6 +57,12 @@
     "slug": "vayeshev",
     "title": "Vayeshev",
     "path": "chapters/vayeshev.md",
-    "status": "review"
+    "status": "review",
+    "audioPreview": {
+      "path": "media/audio/vayeshev-gradium-preview.mp3",
+      "duration": "2:34",
+      "coverage": "weekly spoken study",
+      "narration": "Gradium narration"
+    }
   }
 ]
