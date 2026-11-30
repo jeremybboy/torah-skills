@@ -374,6 +374,68 @@
           "relation": "An explicitly later interpretive layer alongside the chapter, not evidence for its plain-text or classical-source claims."
         }
       ]
+    },
+    {
+      "slug": "vayeshev",
+      "title": "Vayeshev",
+      "compareWith": "vayishlach",
+      "summary": "Three French and three English learning companions, all from approved channels. Torah-Box, Ohr Somayach, Rabbi Sacks and Rabbi Shusterman recur from Vayishlach; exact-portion SHOFAR and HEVRATPINTO lectures take the other French slots. Kaplan is the current weekly upload; the archives supply an overview, sibling rivalry, the sale, speech ethics, and a Hanukkah text study. IDs, titles, channels, playback status and oEmbed checked November 30, 2026. Caption tracks support five language labels. The Sacks label uses the publisher’s English companion text and awaits listening confirmation.",
+      "videos": [
+        {
+          "youtubeId": "XIKiMfZ1Agk",
+          "title": "Résumé de la Paracha VAYECHEV en IA - Rêves de Yossef, Vendu Par Ses Frères, Potiphar, En Prison...",
+          "channel": "Torah-Box",
+          "channelUrl": "https://www.youtube.com/@torahbox",
+          "language": "fr",
+          "format": "Résumé visuel avec illustrations IA — archive",
+          "relation": "Donne des repères sur les rêves de Yossef, la vente, la maison de Potifar et la prison. Les illustrations sont un support de découverte."
+        },
+        {
+          "youtubeId": "0nRy2eFHsxs",
+          "title": "La Paracha Vayechev avec le Rav Oury Cherki.",
+          "channel": "SHOFAR",
+          "channelUrl": "https://www.youtube.com/@SHOFAR_officiel",
+          "language": "fr",
+          "format": "Cours thématique court — archive",
+          "relation": "Rav Oury Cherki examine les rêves et la rivalité de Yossef avec ses frères, en distinguant une lecture thématique de la chronologie du récit."
+        },
+        {
+          "youtubeId": "B2IahW1wqOI",
+          "title": "La Punition de Yaacov par la vente de Yossef est-elle justifiée ?",
+          "channel": "HEVRATPINTO",
+          "channelUrl": "https://www.youtube.com/@HEVRATPINTO",
+          "language": "fr",
+          "format": "Cours d’interprétation — archive",
+          "relation": "Une lecture de la vente de Yossef qui interroge ses conséquences pour Yaacov et prolonge la discussion sur la responsabilité."
+        },
+        {
+          "youtubeId": "5P8tbgpAasU",
+          "title": "Looking Good – Parashat Vayeishev (Rabbi Dovid Kaplan)",
+          "channel": "Ohr Somayach",
+          "channelUrl": "https://www.youtube.com/@OhrSomayach",
+          "language": "en",
+          "format": "Current weekly teaching",
+          "relation": "Rabbi Dovid Kaplan’s November 29 YouTube upload gives an exact-portion teaching to accompany this week’s study of Joseph. Ohr Somayach released the podcast episode November 30."
+        },
+        {
+          "youtubeId": "AhZIiP5Vq58",
+          "title": "Covenant & Conversation | Vayeshev | Rabbi Sacks",
+          "channel": "The Rabbi Sacks Legacy",
+          "channelUrl": "https://www.youtube.com/@rabbisacks",
+          "language": "en",
+          "format": "Philosophical teaching — archive",
+          "relation": "The publisher pairs this talk with Speech Therapy, an essay on speech and conflict that complements the chapter’s first sugya."
+        },
+        {
+          "youtubeId": "FNaQHUCn5rM",
+          "title": "What Does Lighting a Menorah Really Do #1 |Torah Or Vayeshev",
+          "channel": "Rabbi Yosef Shusterman",
+          "channelUrl": "https://www.youtube.com/@bhchabad",
+          "language": "en",
+          "format": "Chassidic text study — archive",
+          "relation": "A Torah Or lesson on the Hanukkah menorah that complements the festival calendar section as a later interpretive layer."
+        }
+      ]
     }
   ]
 }

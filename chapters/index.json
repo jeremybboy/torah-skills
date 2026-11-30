@@ -52,5 +52,11 @@
       "coverage": "Jacob and Esau, prayer and preparation",
       "narration": "Gradium narration"
     }
+  },
+  {
+    "slug": "vayeshev",
+    "title": "Vayeshev",
+    "path": "chapters/vayeshev.md",
+    "status": "review"
   }
 ]
