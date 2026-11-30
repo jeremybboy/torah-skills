@@ -7,28 +7,46 @@ permissions:
   contents: read
 
 jobs:
-  render:
+  warren-sample:
     if: github.ref == 'refs/heads/codex/vayishlach-gradium-render' && github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 21d2c5132be60ad036573d9ab18a149cb21e7fc5
           persist-credentials: false
       - name: Install audio tools
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends ffmpeg
-      - name: Render the approved narration once
-        run: python3 scripts/render_vayishlach_take.py
+      - name: Render one short Warren sample
         env:
           GRADIUM_API_KEY: ${{ secrets.GRADIUM_API_KEY }}
-          GRADIUM_VOICE_ID: ${{ vars.GRADIUM_VOICE_ID }}
-      - name: Save rendered audio
-        if: always()
-        uses: actions/upload-artifact@v4
+          GRADIUM_VOICE_ID: 2rvLkgYrTjtRKncj
+          PYTHONPATH: scripts
+        run: |
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+
+          from weekly_gradium_audio import synthesize
+
+          text = """This week we’re reading Vayeshev, in the book of Genesis. Jacob has settled in Canaan with his family. How does a conversation change when we ask before we judge?
+
+          [pause 3.0]
+
+          Joseph’s question gives someone else room to answer. This Shabbat is also the first day of Hanukkah, and we read from the prophet Zechariah."""
+          with TemporaryDirectory() as directory:
+              result = Path(directory)
+              duration = synthesize(text, result)
+              target = Path(os.environ["RUNNER_TEMP"]) / "vayeshev-warren-sample.mp3"
+              target.write_bytes((result / "preview.mp3").read_bytes())
+              print(f"Verified Warren sample: {duration}.")
+          PY
+      - uses: actions/upload-artifact@v4
         with:
-          name: vayishlach-gradium-take
-          path: ${{ runner.temp }}/vayishlach-take/
-          retention-days: 3
-          if-no-files-found: ignore
+          name: vayeshev-warren-sample
+          path: ${{ runner.temp }}/vayeshev-warren-sample.mp3
+          retention-days: 7
