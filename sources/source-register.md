@@ -66,6 +66,15 @@ Non-Sefaria sources are used when they are better suited for calendar data, artw
 - Media: six videos with verified IDs, titles, channels, and oEmbed, three French and three English; language labels based on publisher context, pending a listening check. Kaplan's same-portion archive is a placeholder until this year's weekly upload is verified.
 - Review status: verify Hebrew, transliteration, renderings, narration and sensitive framing before publication; video companions are not evidence.
 
+## Vayeshev
+
+- Primary reading: [Genesis 37:1–40:23](https://www.sefaria.org/Genesis.37.1-40.23).
+- Calendar: [Hebcal](https://www.hebcal.com/sedrot/vayeshev-20261205) and [Chabad of Beverly Hills](https://www.chabad.org/calendar/view/day.asp?mosadid=14&tdate=12%2F5%2F2026) agree on December 5, 2026 / 25 Kislev 5787 in the Diaspora. Vayeshev is read singly on the first day of Hanukkah. [Numbers 7:1–17](https://www.sefaria.org/Numbers.7.1-17) is the festival maftir and [Zechariah 2:14–4:7](https://www.sefaria.org/Zechariah.2.14-4.7) is the festival haftarah. Confirm local liturgical custom.
+- Classical anchors: Rashi on Genesis 37:4, 37:11, 37:28, 38:26, 39:11, and 40:23; Rashbam on Genesis 37:28; Sotah 10b and 36b; Shabbat 21b for Hanukkah. The chapter marks alternative readings of the sale and of Judah's acknowledgment, and distinguishes aggadah from narrative and practical law.
+- Media: three French and three English, all from approved seed channels. Compared with Vayishlach, four channels recur and SHOFAR and HEVRATPINTO return. YouTube identities, oEmbed and language metadata checked November 30, 2026. [Ohr Somayach](https://ohr.edu/video/looking-good-parashat-vayeishev/) provides Kaplan's current teaching. Rabbi Sacks's spoken English awaits a human listening check.
+- Narration: source-checked spoken draft on the brothers' strained speech and Joseph's question in prison, with a pause after the main question and a brief Hanukkah haftarah connection.
+- Review status: check Hebrew and transliteration, the independent renderings, sensitive framing of coercion and danger, local liturgical practice, media language and narration pronunciation.
+
 ## Verification Standard
 
 Each chapter should identify:
