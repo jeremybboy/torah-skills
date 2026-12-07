@@ -75,6 +75,15 @@ Non-Sefaria sources are used when they are better suited for calendar data, artw
 - Narration: source-checked spoken draft on the brothers' strained speech and Joseph's question in prison, with a pause after the main question and a brief Hanukkah haftarah connection.
 - Review status: check Hebrew and transliteration, the independent renderings, sensitive framing of coercion and danger, local liturgical practice, media language and narration pronunciation.
 
+## Miketz
+
+- **Primary reading.** [Genesis 41:1–44:17](https://www.sefaria.org/Genesis.41.1-44.17).
+- **Calendar.** [Hebcal](https://www.hebcal.com/sedrot/miketz-20261212) and [Chabad of Beverly Hills](https://www.chabad.org/calendar/view/day.asp?mosadid=14&tdate=12%2F12%2F2026) list December 12, 2026 / 2 Tevet 5787 as Miketz and the eighth day of Hanukkah. Miketz is a single portion. [Numbers 7:54–8:4](https://www.sefaria.org/Numbers.7.54-8.4) is the festival maftir and [I Kings 7:40–50](https://www.sefaria.org/I_Kings.7.40-50) is the festival haftarah. Confirm congregational custom.
+- **Classical anchors.** [Rashi on 41:16](https://www.sefaria.org/Rashi_on_Genesis.41.16.1), [Rashi on 41:34](https://www.sefaria.org/Rashi_on_Genesis.41.34.1), [Ramban on 42:9](https://www.sefaria.org/Ramban_on_Genesis.42.9.1), [Ramban on 42:21](https://www.sefaria.org/Ramban_on_Genesis.42.21.1), [Bereshit Rabbah 90:5](https://www.sefaria.org/Bereshit_Rabbah.90.5), [Bava Batra 173b](https://www.sefaria.org/Bava_Batra.173b), and [Shabbat 21b](https://www.sefaria.org/Shabbat.21b). [Choshen Mishpat 129](https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.129) gives a later legal treatment of guarantors.
+- **Media.** Three French and three English from the same six approved channels as Vayeshev. All six YouTube identities and embeds verified on December 7, 2026. [Kaplan's current Hanukkah teaching](https://www.youtube.com/watch?v=KEGkev_UFjc) covers the festival; recheck for an exact Miketz upload on Friday. The Sacks language label uses publisher context and needs listening confirmation.
+- **Narration.** The spoken draft connects Joseph's reserve plan with Judah's promise and closes with the lampstands of Solomon's Temple in the second Hanukkah haftarah.
+- **Human review.** Check the Hebrew and independent renderings, the two readings of the reserve instruction in Genesis 41:34, the bounds of the legal analogy, the uncertainty around the goblet episode, local readings, and narration pronunciation.
+
 ## Verification Standard
 
 Each chapter should identify:

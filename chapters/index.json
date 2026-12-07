@@ -64,5 +64,11 @@
       "coverage": "weekly spoken study",
       "narration": "Gradium narration"
     }
+  },
+  {
+    "slug": "miketz",
+    "title": "Miketz",
+    "path": "chapters/miketz.md",
+    "status": "review"
   }
 ]
