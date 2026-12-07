@@ -436,6 +436,68 @@
           "relation": "A Torah Or lesson on the Hanukkah menorah that complements the festival calendar section as a later interpretive layer."
         }
       ]
+    },
+    {
+      "slug": "miketz",
+      "title": "Miketz",
+      "compareWith": "vayeshev",
+      "summary": "Three French and three English companions, preserving all six approved channels from Vayeshev. The set covers narrative overview, dream interpretation, responsibility, Chassidut, and Hanukkah. Kaplan's December 7 Hanukkah talk is current. The Monday search did not find a current exact-portion upload from Kaplan. YouTube watch metadata and oEmbed confirmed all six IDs, titles, channels and embed availability on December 7, 2026. Captions support five language labels. The Rabbi Sacks video links directly to the publisher's English Sibling Rivalry essay. Confirm its spoken language by listening.",
+      "videos": [
+        {
+          "youtubeId": "1ZrSftRn5rc",
+          "title": "Résumé de la Paracha MIKETS en IA : Rêves du Pharaon, Yossef sort de Prison, Famine en Égypte,...",
+          "channel": "Torah-Box",
+          "channelUrl": "https://www.youtube.com/@torahbox",
+          "language": "fr",
+          "format": "Résumé visuel avec illustrations IA — archive",
+          "relation": "Présente les rêves de Pharaon, la sortie de prison de Yossef et la famine. Le résumé aide à suivre le récit avant l’étude des versets."
+        },
+        {
+          "youtubeId": "YJNc6kPF1Ws",
+          "title": "La Paracha Mikets avec le Rav Oury Cherki.",
+          "channel": "SHOFAR",
+          "channelUrl": "https://www.youtube.com/@SHOFAR_officiel",
+          "language": "fr",
+          "format": "Cours thématique court — archive",
+          "relation": "Rav Oury Cherki met en relation les rêves de Pharaon, le Nil et une hypothèse sur ce que Yossef pouvait croire au sujet de sa vente. À écouter en regard des incertitudes sur ses intentions."
+        },
+        {
+          "youtubeId": "z-E7aj3FlvA",
+          "title": "L'envoyé de Dieu",
+          "channel": "HEVRATPINTO",
+          "channelUrl": "https://www.youtube.com/@HEVRATPINTO",
+          "language": "fr",
+          "format": "Cours d’interprétation — archive",
+          "relation": "Rabbi Moché Pinto donne un cours intitulé « L’envoyé de Dieu » pour Mikéts. À rapprocher de la réponse de Yossef à Pharaon en Genèse 41:16."
+        },
+        {
+          "youtubeId": "KEGkev_UFjc",
+          "title": "Chanukah – The Mesora – Rabbi Dovid Kaplan",
+          "channel": "Ohr Somayach",
+          "channelUrl": "https://www.youtube.com/@OhrSomayach",
+          "language": "en",
+          "format": "Current Hanukkah teaching",
+          "relation": "Rabbi Dovid Kaplan discusses Hanukkah tradition in an Ohr Somayach event for 5787, uploaded December 7. It accompanies the festival context. No current exact-portion Kaplan upload was found in the Monday search."
+        },
+        {
+          "youtubeId": "NDCSxGLIB-8",
+          "title": "Covenant & Conversation | Mikketz | Rabbi Sacks",
+          "channel": "The Rabbi Sacks Legacy",
+          "channelUrl": "https://www.youtube.com/@rabbisacks",
+          "language": "en",
+          "format": "Philosophical teaching — archive",
+          "relation": "The publisher pairs this Mikketz talk with its English Sibling Rivalry essay. It complements the brothers’ confession and Judah’s responsibility for Benjamin."
+        },
+        {
+          "youtubeId": "ndUjYeUlRvc",
+          "title": "Miketz and the Inner Freedom That Brings True Simcha #1 | Daily Chassidus",
+          "channel": "Rabbi Yosef Shusterman",
+          "channelUrl": "https://www.youtube.com/@bhchabad",
+          "language": "en",
+          "format": "Chassidic text study — archive",
+          "relation": "An exact-portion Torah Ohr lesson from Rabbi Yosef Shusterman on joy and inner freedom in difficult circumstances. It complements the later-interpretation section."
+        }
+      ]
     }
   ]
 }

@@ -64,5 +64,17 @@
       "coverage": "weekly spoken study",
       "narration": "Gradium narration"
     }
+  },
+  {
+    "slug": "miketz",
+    "title": "Miketz",
+    "path": "chapters/miketz.md",
+    "status": "review",
+    "audioPreview": {
+      "path": "media/audio/miketz-gradium-preview.mp3",
+      "duration": "2:31",
+      "coverage": "weekly spoken study",
+      "narration": "Gradium narration"
+    }
   }
 ]
