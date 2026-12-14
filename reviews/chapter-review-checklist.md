@@ -4,8 +4,8 @@ Use this checklist before treating a chapter as publishable.
 
 ## Structure
 
-- The chapter follows all ten required sections.
-- Any optional Step 0 orientation is useful and does not displace the ten required sections.
+- Step 0 precedes all ten required sections and gives a beginner enough context to start here.
+- Three to five indispensable elements have primary references in the source baseline and appear in the chapter.
 - Five sugyot are present.
 - Five key verses are present.
 - The selection criteria are stated or clearly implied.
@@ -34,4 +34,11 @@ Use this checklist before treating a chapter as publishable.
 - Mark missing themes.
 - Mark weak or overconfident source claims.
 - Decide which key verses should be replaced before expanding the chapter.
+
+## Short-form narration
+
+- Check each indispensable element against the spoken script. Listen for recognizable events or practices, clear relationships and the full arc through the portion's ending.
+- Read aloud for natural pacing and transitions. A beginner can recount what happened and a returning listener can recognize this portion.
+- The deeper questions arise from the text, commentary is attributed, and the application follows the source discussion.
+- Listen to the generated recording and check Hebrew pronunciation and pauses. Confirm it reads the matching narration, that the MP3 plays, and that the duration and coverage in `chapters/index.json` describe it. Review all three together when replacing a recording.
 

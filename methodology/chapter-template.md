@@ -1,8 +1,16 @@
 # Chapter Template
 
-When useful, begin with an optional **Step 0: Orientation Prelude**: locate the book and passage, larger narrative, people and relationships, relevant geography, genealogy, or history, festival or special-reading context, and a familiar Jewish-life entry point. Do not force a hook; Step 0 does not renumber or replace the required framework.
+## 0. Orientation Prelude
 
-Every parashah chapter then follows this order.
+Begin every new or substantially revised chapter with this section, before Step 1. Name the Torah book and passage, explain the preceding events or instructions a beginner needs, and introduce the principal people and relationships. Establish the portion's defining events, imagery, commandments or textual features, and the tension they raise. Include geography, history or calendar context when it helps the reader understand the portion independently.
+
+For a legal or ritual portion, explain who carries out the defining commandments, where they apply and what is at stake for the people concerned. Use narrative where the text gives it.
+
+Before drafting, select [three to five indispensable elements](selection-criteria.md#indispensable-elements). Use them to guide the prelude and overview. Record their primary references in the source baseline so a reviewer can check that the chapter and its short adaptations preserve them.
+
+## Required ten-step framework
+
+Follow the prelude with the ten numbered sections below.
 
 1. Opening Reflection
 2. Narrative Overview — include what precedes the parashah, its place in the larger narrative, and meaningful comparisons with repeated or retold accounts.

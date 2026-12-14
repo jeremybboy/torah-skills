@@ -10,6 +10,12 @@ AI-assisted draft for human review. Confirm the Hebrew and editorial renderings,
 
 [Genesis 41:1–44:17](https://www.sefaria.org/Genesis.41.1-44.17). Shabbat, December 12, 2026 / 2 Tevet 5787 in Los Angeles, Diaspora. Miketz is read singly on the eighth day of Hanukkah. The maftir is [Numbers 7:54–8:4](https://www.sefaria.org/Numbers.7.54-8.4) and the haftarah is [I Kings 7:40–50](https://www.sefaria.org/I_Kings.7.40-50). [Hebcal](https://www.hebcal.com/sedrot/miketz-20261212) · [Chabad of Beverly Hills](https://www.chabad.org/calendar/view/day.asp?mosadid=14&tdate=12%2F12%2F2026)
 
+## 0. Orientation Prelude
+
+Miketz continues the story of Jacob's family in Genesis. Joseph, Jacob's son, was sold into slavery after his brothers turned against him. He was taken to Egypt and later imprisoned. The cupbearer whose dream Joseph interpreted has returned to Pharaoh's service and forgotten him. [Genesis 37:23–36](https://www.sefaria.org/Genesis.37.23-36) · [Genesis 39:19–23](https://www.sefaria.org/Genesis.39.19-23) · [Genesis 40:9–23](https://www.sefaria.org/Genesis.40.9-23)
+
+Pharaoh's dreams bring Joseph out of prison and eventually put Egypt's grain under his authority. The famine brings his brothers to him. They need food and have no idea who is questioning them. Benjamin, Joseph's younger brother, becomes the one Jacob fears losing and Judah promises to bring home. As the silver goblet puts that promise to the test, Joseph's new authority raises a question about what he seeks from the family that betrayed him. [Genesis 41:14–44](https://www.sefaria.org/Genesis.41.14-44) · [Genesis 42:6–13](https://www.sefaria.org/Genesis.42.6-13) · [Genesis 43:8–10](https://www.sefaria.org/Genesis.43.8-10) · [Genesis 44:1–17](https://www.sefaria.org/Genesis.44.1-17)
+
 ## 1. Opening Reflection
 
 **Framing question**
@@ -20,9 +26,11 @@ Pharaoh asks Joseph for an answer and gives him authority to act. Jacob asks who
 
 ## 2. Narrative Overview
 
-Two years pass before Pharaoh dreams of cows and ears of grain. The cupbearer remembers Joseph, who is brought out of prison. Joseph reads both dreams as one announcement about Egypt's future and proposes storing grain during the years of plenty. Pharaoh appoints him to oversee the response. When famine reaches Canaan, Jacob sends his sons to Egypt for food. Joseph knows them and they fail to recognize him. He accuses them of spying, holds Simeon and requires them to bring Benjamin on their next visit.
+Two years pass before Pharaoh dreams that seven thin cows swallow seven healthy cows. In a second dream, thin ears of grain swallow seven full ears. Pharaoh's advisers cannot give him an interpretation, and the cupbearer remembers Joseph. Joseph says the answer comes from God, reads both dreams as an announcement of seven years of plenty followed by seven years of famine, and proposes storing grain during the good years. Pharaoh puts him in charge of carrying out the plan. [Genesis 41:1–44](https://www.sefaria.org/Genesis.41.1-44)
 
-Judah personally guarantees Benjamin's return. The brothers come back with him and share a meal at Joseph's house. Joseph has a silver goblet placed in Benjamin's sack. When the goblet is found, the brothers return together. Joseph says Benjamin alone will remain enslaved and tells the others to go home. The portion ends with Benjamin's fate unresolved. [Primary text](https://www.sefaria.org/Genesis.41.1-44.17)
+When famine reaches Canaan, Jacob sends his sons to Egypt for food. Joseph recognizes them. They fail to recognize him. He accuses them of spying, holds Simeon and requires them to bring Benjamin on their next visit. The brothers recall how they ignored Joseph's pleas, and Joseph turns away to weep. [Genesis 42:6–24](https://www.sefaria.org/Genesis.42.6-24)
+
+Judah personally guarantees Benjamin's return. The brothers come back with him and share a meal at Joseph's house. Joseph has a silver goblet placed in Benjamin's sack. When it is found, the brothers return together. Joseph says Benjamin alone will remain enslaved and tells the others to go home. Miketz ends with Benjamin's fate unresolved. Joseph reveals his identity to his brothers in Vayigash. [Genesis 43:8–10](https://www.sefaria.org/Genesis.43.8-10) · [Genesis 43:15–44:17](https://www.sefaria.org/Genesis.43.15-44.17) · [Genesis 45:1–15](https://www.sefaria.org/Genesis.45.1-15)
 
 ## 3. Five Principal Sugyot
 
@@ -268,3 +276,11 @@ For study, compare the attention given to making and placing the sanctuary's ves
 - **Classical anchors.** Onkelos, Rashi, Ramban, Bereshit Rabbah 90:5, Bava Batra 173b, Shabbat 21b, and Shulchan Arukh, Choshen Mishpat 129.
 - **Calendar sources.** Hebcal and Chabad of Beverly Hills. Video companions belong to the separate media collection.
 - **Human review.** Check the verse spellings and pronunciation, translation of `veḥimesh` and `biladai`, the distinction between the literary and legal readings of Judah's pledge, and the uncertainty about Joseph's motives. Verify the congregation's festival readings and listen to the narration before publication.
+
+### Indispensable elements
+
+1. Jacob's son Joseph was sold, taken to Egypt, and imprisoned. [Genesis 37:23–36](https://www.sefaria.org/Genesis.37.23-36) · [Genesis 39:19–23](https://www.sefaria.org/Genesis.39.19-23)
+2. Pharaoh's cows and ears of grain give the same disturbing image of plenty being swallowed. [Genesis 41:1–8, 25–32](https://www.sefaria.org/Genesis.41.1-32)
+3. Joseph attributes the answer to God and proposes storing grain before the famine. [Genesis 41:16, 25–36](https://www.sefaria.org/Genesis.41.16-36)
+4. Joseph recognizes his brothers, hears their remorse, and weeps while his identity is still hidden. [Genesis 42:7–24](https://www.sefaria.org/Genesis.42.7-24)
+5. Judah guarantees Benjamin, the goblet threatens to divide the family again, and Miketz ends before Joseph reveals himself. [Genesis 43:8–10](https://www.sefaria.org/Genesis.43.8-10) · [Genesis 44:1–17](https://www.sefaria.org/Genesis.44.1-17) · [Genesis 45:1–15](https://www.sefaria.org/Genesis.45.1-15)

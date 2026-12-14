@@ -4,7 +4,8 @@ Use this reference for full parashah chapters and for any artifact that needs th
 
 ## Contents
 
-- Optional Orientation Prelude (Step 0)
+- Orientation Prelude (Step 0)
+- Indispensable Elements
 - Required 10-Step Framework
 - Section Requirements
 - Repetition and Comparison Rule
@@ -13,11 +14,13 @@ Use this reference for full parashah chapters and for any artifact that needs th
 - Review Checklist
 - Source Baseline
 
-## Optional Orientation Prelude (Step 0)
+## Orientation Prelude (Step 0)
 
-Use a short orientation prelude before Step 1 when the learner needs context. It may identify the biblical book and passage, the larger narrative, key people and relationships, relevant geography, genealogy, or history, festival or special-reading context, and a familiar point of entry from Jewish life. Do not force a contemporary hook when it does not clarify the text.
+Use `## 0. Orientation Prelude` before Step 1 in every new or substantially revised chapter. Name the book and passage, give the essential prior context, introduce the principal people and relationships, and establish the defining events, imagery, commandments or textual features and the tension they raise. A beginner should be able to start here without last week's study. For legal or ritual material, orient the reader to the practices, people and textual setting.
 
-Step 0 is optional. It does not replace, renumber, or dilute the required 10-step framework.
+## Indispensable Elements
+
+Before drafting, select three to five identity-defining elements and give each a primary Torah reference. See the repository's [selection criteria](https://github.com/jeremybboy/torah-skills/blob/main/methodology/selection-criteria.md#indispensable-elements) for the selection rules. Record them in the chapter's source baseline and carry them into short adaptations. Choose the five sugyot and five key verses separately.
 
 ## Required 10-Step Framework
 
@@ -38,7 +41,7 @@ Every parashah chapter follows this order:
 
 ### 1. Opening Reflection
 
-Open the study rather than front-loading conclusions. Include a framing question, several reflection prompts, and a central theme. If no Step 0 is used, provide the minimum orientation needed here.
+Build on the orientation with a framing question, reflection prompts, and a central theme.
 
 ### 2. Narrative Overview
 
@@ -133,7 +136,8 @@ Choose the five sugyot and five key verses by ranked learning value, not by what
 
 ## Review Checklist
 
-- All ten required sections are present.
+- The orientation prelude precedes all ten required sections.
+- Three to five indispensable elements have primary references in the source baseline and appear in any short adaptation.
 - Five sugyot are present.
 - Five key verses are present.
 - Selection criteria are stated or clearly implied.
