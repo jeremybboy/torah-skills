@@ -60,3 +60,9 @@ Follow the [short-form weekly narration adapter](plugins/torah-skills/skills/tor
 In the plain-text script, put `[pause 3.0]` on its own line after the main question and `[pause 1.1]` at up to two major transitions. Put spoken paragraphs on both sides of each cue.
 
 The renderer reserves the marked pauses during MP3 assembly and uses Gradium speed guidance plus bounded pitch-preserving adjustment toward 122 spoken words per minute. It renders each section once within Gradium's request limit and preserves support for earlier plain scripts. Use the [chapter review checklist](reviews/chapter-review-checklist.md) to review the recording and its metadata.
+
+### Miketz recording review
+
+On `main`, open **Actions → Render Revised Miketz Audio → Run workflow**. The job reads the Miketz review script from that commit and uses the configured Gradium voice and existing synthesis function. The `miketz-audio-review` artifact contains the narration, verified MP3, and the proposed `audioPreview` entry.
+
+Listen to the MP3 against the bundled script. Bring both files and the metadata entry into a content PR together, and run the site validator before review. The live recording changes when the content PR is merged.
