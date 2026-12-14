@@ -1,0 +1,65 @@
+name: Render Revised Miketz Audio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: miketz-audio-review
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Install MP3 conversion tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Render the Miketz review script with Gradium
+        env:
+          GRADIUM_API_KEY: ${{ secrets.GRADIUM_API_KEY }}
+          GRADIUM_VOICE_ID: ${{ vars.GRADIUM_VOICE_ID }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+
+          from scripts.weekly_gradium_audio import entry, synthesize
+
+          if not os.environ.get("GRADIUM_VOICE_ID"):
+              raise SystemExit("Set GRADIUM_VOICE_ID to the voice used for Miketz.")
+
+          source = Path("reviews/miketz-narration-revision.txt").read_bytes()
+          index = json.loads(Path("chapters/index.json").read_text(encoding="utf-8"))
+          preview = entry(index, "miketz")["audioPreview"].copy()
+          output = Path(os.environ["RUNNER_TEMP"]) / "miketz-audio-review"
+          with TemporaryDirectory() as directory:
+              temporary = Path(directory)
+              preview["duration"] = synthesize(source.decode("utf-8"), temporary)
+              output.mkdir()
+              (output / Path(preview["path"]).name).write_bytes(
+                  (temporary / "preview.mp3").read_bytes()
+              )
+
+          (output / "miketz-narration.txt").write_bytes(source)
+          (output / "audioPreview.json").write_text(
+              json.dumps(preview, indent=2) + "\n", encoding="utf-8"
+          )
+          PY
+      - name: Attach the review bundle to this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: miketz-audio-review
+          path: ${{ runner.temp }}/miketz-audio-review/
+          if-no-files-found: error
