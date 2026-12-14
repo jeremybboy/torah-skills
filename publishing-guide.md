@@ -28,7 +28,7 @@ Recommended review labels:
 
 ## Chapter Workflow
 
-1. Draft chapter in `chapters/<parashah>.md`.
+1. Select the [indispensable elements](methodology/selection-criteria.md#indispensable-elements) and draft the chapter in `chapters/<parashah>.md` using the [chapter template](methodology/chapter-template.md).
 2. Add the chapter to `chapters/index.json`.
 3. Check the five key verses against `methodology/selection-criteria.md`.
 4. Check source claims against `sources/source-register.md`.
@@ -55,12 +55,8 @@ Recommended review labels:
 
 ### Weekly narration method
 
-Aim for about three minutes or 300–360 spoken words. Use one conversational narrator and short sentences with one new thought each.
+Follow the [short-form weekly narration adapter](plugins/torah-skills/skills/torah-study/references/output-adapters.md#short-form-weekly-narration) for editorial decisions. Aim for about three minutes or 300–360 spoken words within the 6,000-character limit.
 
-1. Name the week's parashah and Torah book. Set the scene with the people, the prior event, and what is at stake.
-2. Ask one central question that arises from that scene. Give the listener three seconds to form an answer.
-3. Develop one or two sugyot in narrative order. Read a short key verse out loud, attribute the classical commentary, and explain how the evidence supports or complicates a plausible first reading.
-4. Turn that reasoning into one question the listener can use. Briefly connect the lesson to the verified Shabbat reading or haftarah when the text makes the connection meaningful. Keep fuller context and source links in the written chapter.
-5. In the plain-text script, put `[pause 3.0]` on its own line after the main question and `[pause 1.1]` at up to two major transitions. These are recording cues, with spoken paragraphs on both sides.
+In the plain-text script, put `[pause 3.0]` on its own line after the main question and `[pause 1.1]` at up to two major transitions. Put spoken paragraphs on both sides of each cue.
 
-The renderer reserves the marked pauses during MP3 assembly and uses Gradium speed guidance plus bounded pitch-preserving adjustment toward 122 spoken words per minute. It renders each section once within Gradium's request limit and preserves support for earlier plain scripts. During human review, listen for clear names, enough room after the main question, and whether the verse, commentary, and application are distinct. The Vayishlach audio study in PR #21 is the reference example.
+The renderer reserves the marked pauses during MP3 assembly and uses Gradium speed guidance plus bounded pitch-preserving adjustment toward 122 spoken words per minute. It renders each section once within Gradium's request limit and preserves support for earlier plain scripts. Use the [chapter review checklist](reviews/chapter-review-checklist.md) to review the recording and its metadata.

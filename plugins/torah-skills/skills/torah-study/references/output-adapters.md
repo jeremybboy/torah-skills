@@ -6,9 +6,11 @@ Use this reference when the user asks for an output other than a full written ch
 
 Every output must preserve the source chain. The format can change, but the methodology cannot disappear.
 
+Before drafting a short adaptation, identify the source-anchored indispensable elements from the chapter methodology. Carry each into the adaptation and fit the depth of commentary to the format.
+
 ## Website Chapter
 
-Use the full 10-step framework. Keep the Markdown structure stable, add a source baseline, and ensure local assets have clear provenance.
+Start with the mandatory orientation prelude, then use the full 10-step framework. Keep the Markdown structure stable, add a source baseline, and ensure local assets have clear provenance.
 
 ## Lesson Plan
 
@@ -38,6 +40,19 @@ Follow productive tangents when they deepen the source and answer them fully. Af
 ## Long-Form Audio Shiur or Voice Study Mode
 
 Build a slow, conversational source journey: read or identify the exact passage, explain its context, state the question, develop classical responses, draw out halachic or philosophical implications when supported, and pause before continuing. Develop the five principal sugyot rather than listing them, with no pressure to keep the lesson short. Use natural transitions instead of repeatedly announcing step numbers, identify quoted passages clearly for listeners, and pause after substantial units so the learner can ask a question or say “continue.” Accuracy and source distinctions remain mandatory even when the delivery sounds informal.
+
+## Short-Form Weekly Narration
+
+Compress the analysis while preserving the identity of the parashah. Use one conversational narrator. Write a spoken miniature that a beginner can follow without the prior week's chapter.
+
+1. Name the book and parashah. Introduce the people, relationships and preceding events needed to understand the situation. For legal or ritual material, establish the practices and their setting.
+2. Tell the defining events or explain the defining practices with concrete details. Preserve all three to five indispensable elements, including the ending's tension where relevant. Give context and defining content roughly half or more of the script when appropriate.
+3. Let one or two deeper questions emerge from what the listener has heard. Use a brief key verse and an attributed classical reading. Signal where the Torah's account ends and an interpretation begins.
+4. Close with a reflection the listener can use. Include the verified calendar or haftarah only when the connection earns its space after the defining content is in place.
+
+Use short sentences and clear transitions. Let the structure follow the portion rather than reciting the ten sections. Keep primary references in the written chapter's source baseline and cite the passage and commentator naturally when speaking. Follow the [publishing guide](https://github.com/jeremybboy/torah-skills/blob/main/publishing-guide.md#weekly-narration-method) for the production length and pause cues.
+
+Read the script aloud. Check whether a beginner can recount what happened, whether a returning listener can recognize the portion from its details, and whether the questions arise from the text. Revise a script that could fit a different portion with the names swapped.
 
 ## Video Script
 

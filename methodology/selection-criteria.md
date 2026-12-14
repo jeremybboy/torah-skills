@@ -1,5 +1,15 @@
 # Selection Criteria
 
+## Indispensable Elements
+
+Before drafting the chapter or adapting it to a short format, select three to five elements a beginner needs to understand what happens and a returning reader needs to recognize the portion. Favor signature events or imagery, essential relationships, defining commandments or theological developments, and tensions or consequences that carry the Torah's larger argument forward.
+
+Give each element a primary Torah reference. An essential setup can be anchored in the preceding portion and identified as background. For a legal or ritual portion, choose the defining practices, categories or distinctions and their textual setting. Give an unresolved ending its proper place when it matters to the next reading.
+
+Keep these selections in the chapter's source baseline. Check them separately from the five sugyot and five key verses. The lists serve different purposes and may share references. Carry all three to five elements into short adaptations. If time is tight, condense the commentary and application first.
+
+## Principal Sugyot and Key Verses
+
 The five key verses and five sugyot should not be chosen because they are merely interesting. They should be chosen because they carry the parashah's strongest learning value.
 
 ## Ranked Rubric
