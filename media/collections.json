@@ -498,6 +498,68 @@
           "relation": "An exact-portion Torah Ohr lesson from Rabbi Yosef Shusterman on joy and inner freedom in difficult circumstances. It complements the later-interpretation section."
         }
       ]
+    },
+    {
+      "slug": "vayigash",
+      "title": "Vayigash",
+      "compareWith": "miketz",
+      "summary": "Three French and three English companions from the same six approved channels as Miketz. This week’s Kaplan upload is on the exact portion. The archives cover the story, Judah and Joseph’s dialogue, family wounds and Chassidic interpretation. YouTube watch and oEmbed metadata confirmed all six IDs, titles, channels and embed availability on December 14, 2026. Captions support five language labels. The Sacks video links to the publisher’s English essay. Confirm its spoken language by listening.",
+      "videos": [
+        {
+          "youtubeId": "_gEkulkS8q4",
+          "title": "Résumé de la Paracha VAYIGACH en IA - Yossef Est En Vie, Yaakov Déménage En Égypte,...",
+          "channel": "Torah-Box",
+          "channelUrl": "https://www.youtube.com/@torahbox",
+          "language": "fr",
+          "format": "Résumé visuel avec illustrations IA — archive",
+          "relation": "Reprend la révélation de Yossef et le départ de Yaakov pour l’Égypte. Un premier repère pour suivre ces deux scènes du récit."
+        },
+        {
+          "youtubeId": "LjUpvK3gU_A",
+          "title": "La Paracha Vayigach avec le Rav Oury Cherki",
+          "channel": "SHOFAR",
+          "channelUrl": "https://www.youtube.com/@SHOFAR_officiel",
+          "language": "fr",
+          "format": "Cours thématique court — archive",
+          "relation": "Rav Oury Cherki s’arrête sur le changement dans le dialogue entre Yehouda et Yossef et sur ses conséquences pour le peuple d’Israël."
+        },
+        {
+          "youtubeId": "58HGwBFHfl4",
+          "title": "Rabbi Moshé PINTO - Quand une blessure traverse les générations",
+          "channel": "HEVRATPINTO",
+          "channelUrl": "https://www.youtube.com/@HEVRATPINTO",
+          "language": "fr",
+          "format": "Cours d’interprétation — archive",
+          "relation": "Le cours de Rabbi Moshé Pinto pour Vayigach 2025 propose d’examiner une blessure familiale dans la durée, en lien avec la vente de Yossef et les retrouvailles."
+        },
+        {
+          "youtubeId": "8JMgiF9GFQw",
+          "title": "I Need Your Brother – Parashat Vayigash (Rabbi Dovid Kaplan)",
+          "channel": "Ohr Somayach",
+          "channelUrl": "https://www.youtube.com/@OhrSomayach",
+          "language": "en",
+          "format": "Current weekly teaching",
+          "relation": "Rabbi Dovid Kaplan’s exact-portion teaching, uploaded December 14, accompanies the study of Judah’s offer to stay in his brother’s place."
+        },
+        {
+          "youtubeId": "7PmvxDJcs7A",
+          "title": "Covenant & Conversation | Vayigash | Rabbi Sacks",
+          "channel": "The Rabbi Sacks Legacy",
+          "channelUrl": "https://www.youtube.com/@rabbisacks",
+          "language": "en",
+          "format": "Philosophical teaching — archive",
+          "relation": "The publisher pairs this talk with the English essay The Space Between. Consider the role of personal space and closeness when reading Joseph’s private conversation with his brothers."
+        },
+        {
+          "youtubeId": "XUui2BkSRws",
+          "title": "Parsha Vayigash |  Yosef VS Yehuda | Chassidut and Kabbalah",
+          "channel": "Rabbi Yosef Shusterman",
+          "channelUrl": "https://www.youtube.com/@bhchabad",
+          "language": "en",
+          "format": "Chassidic text study — archive",
+          "relation": "Rabbi Yosef Shusterman explores the encounter between Joseph and Judah through Chassidut and Kabbalah, alongside the chapter’s later interpretation."
+        }
+      ]
     }
   ]
 }

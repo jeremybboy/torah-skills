@@ -76,5 +76,11 @@
       "coverage": "weekly spoken study",
       "narration": "Gradium narration"
     }
+  },
+  {
+    "slug": "vayigash",
+    "title": "Vayigash",
+    "path": "chapters/vayigash.md",
+    "status": "review"
   }
 ]

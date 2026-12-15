@@ -84,6 +84,14 @@ Non-Sefaria sources are used when they are better suited for calendar data, artw
 - **Narration.** The spoken draft connects Joseph's reserve plan with Judah's promise and closes with the lampstands of Solomon's Temple in the second Hanukkah haftarah.
 - **Human review.** Check the Hebrew and independent renderings, the two readings of the reserve instruction in Genesis 41:34, the bounds of the legal analogy, the uncertainty around the goblet episode, local readings, and narration pronunciation.
 
+## Vayigash
+
+- **Primary reading.** [Genesis 44:18–47:27](https://www.sefaria.org/Genesis.44.18-47.27). [Genesis 50:15–21](https://www.sefaria.org/Genesis.50.15-21) is a later biblical comparison for Joseph's response to the sale.
+- **Calendar.** December 19, 2026 / 9 Tevet 5787, Los Angeles/Diaspora. A single regular portion with [Ezekiel 37:15–28](https://www.sefaria.org/Ezekiel.37.15-28) as haftarah. [Hebcal Diaspora](https://www.hebcal.com/sedrot/vayigash-20261219) · [Hebcal Israel](https://www.hebcal.com/sedrot/vayigash-20261219?i=on)
+- **Classical anchors.** [Rashi on Genesis 44:32–33](https://www.sefaria.org/Rashi_on_Genesis.44.32.1-44.33.1), [45:1](https://www.sefaria.org/Rashi_on_Genesis.45.1.1), [46:3](https://www.sefaria.org/Rashi_on_Genesis.46.3.1), and [47:21](https://www.sefaria.org/Rashi_on_Genesis.47.21.1), [Ramban on Genesis 46:1](https://www.sefaria.org/Ramban_on_Genesis.46.1.1), [Megillah 16b](https://www.sefaria.org/Megillah.16b), and [Bava Batra 173b](https://www.sefaria.org/Bava_Batra.173b).
+- **Media.** Three French and three English from the same six approved channels as Miketz. Watch and oEmbed checks passed December 14, 2026, including [Kaplan's current Vayigash talk](https://www.youtube.com/watch?v=8JMgiF9GFQw). The Sacks language label uses the linked English essay and needs a listening check.
+- **Narration and human review.** The spoken draft follows Judah's appeal, Joseph's disclosure, the reunion in Egypt, and the famine terms. Review Hebrew pronunciation, Rashi's attribution, the scope of Joseph's words about providence and reconciliation, and the language used for Pharaoh's famine policy.
+
 ## Verification Standard
 
 Each chapter should identify:
