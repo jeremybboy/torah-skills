@@ -81,6 +81,12 @@
     "slug": "vayigash",
     "title": "Vayigash",
     "path": "chapters/vayigash.md",
-    "status": "review"
+    "status": "review",
+    "audioPreview": {
+      "path": "media/audio/vayigash-gradium-preview.mp3",
+      "duration": "2:36",
+      "coverage": "weekly spoken study",
+      "narration": "Gradium narration"
+    }
   }
 ]
