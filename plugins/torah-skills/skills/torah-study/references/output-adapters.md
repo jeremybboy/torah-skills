@@ -45,9 +45,9 @@ Build a slow, conversational source journey: read or identify the exact passage,
 
 Compress the analysis while preserving the identity of the parashah. Use one conversational narrator. Write a spoken miniature that a beginner can follow without the prior week's chapter.
 
-1. Name the book and parashah. Introduce the people, relationships and preceding events needed to understand the situation. For legal or ritual material, establish the practices and their setting.
-2. Tell the defining events or explain the defining practices with concrete details. Preserve all three to five indispensable elements, including the ending's tension where relevant. Give context and defining content roughly half or more of the script when appropriate.
-3. Let one or two deeper questions emerge from what the listener has heard. Use a brief key verse and an attributed classical reading. Signal where the Torah's account ends and an interpretation begins.
+1. Name the book and parashah. Give the listener the context they need for the main question, then ask it within the first 30% of the spoken script. For legal or ritual material, briefly establish the practice and its setting.
+2. Limit setup and recap together to 30% of the script's spoken words. Count them wherever they appear and exclude pause cues from the word count. Preserve all three to five indispensable elements across the script, including the ending's tension where relevant.
+3. Develop one or two questions using a brief key verse and an attributed classical reading. Bring in a defining scene or practice where it helps explain the verse or examine an interpretation. Signal where the Torah's account ends and an interpretation begins.
 4. Close with a reflection the listener can use. Include the verified calendar or haftarah only when the connection earns its space after the defining content is in place.
 
 Use short sentences and clear transitions. Let the structure follow the portion rather than reciting the ten sections. Keep primary references in the written chapter's source baseline and cite the passage and commentator naturally when speaking. Follow the [publishing guide](https://github.com/jeremybboy/torah-skills/blob/main/publishing-guide.md#weekly-narration-method) for the production length and pause cues.
