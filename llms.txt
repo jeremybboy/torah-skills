@@ -30,6 +30,7 @@ Most source links point to Sefaria. This project curates learning pathways and i
 - [Vayeshev](https://jeremybboy.github.io/torah-skills/chapters/vayeshev.md): Human-review draft for Genesis 37:1–40:23 and December 5, 2026, with five sugyot, five verses, Hanukkah readings, and bilingual learning companions.
 
 - [Miketz](https://jeremybboy.github.io/torah-skills/chapters/miketz.md): Human-review draft for Genesis 41:1–44:17 and December 12, 2026, with five sugyot, five verses, readings for the second Shabbat of Hanukkah, and bilingual learning companions.
+- [Vayigash](https://jeremybboy.github.io/torah-skills/chapters/vayigash.md): Human-review draft for Genesis 44:18–47:27 and December 19, 2026, with five sugyot, five verses, a spoken study, and bilingual learning companions.
 
 ## Optional
 
