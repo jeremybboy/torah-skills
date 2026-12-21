@@ -92,6 +92,14 @@ Non-Sefaria sources are used when they are better suited for calendar data, artw
 - **Media.** Three French and three English from the same six approved channels as Miketz. Watch and oEmbed checks passed December 14, 2026, including [Kaplan's current Vayigash talk](https://www.youtube.com/watch?v=8JMgiF9GFQw). The Sacks language label uses the linked English essay and needs a listening check.
 - **Narration and human review.** The spoken draft follows Judah's appeal, Joseph's disclosure, the reunion in Egypt, and the famine terms. Review Hebrew pronunciation, Rashi's attribution, the scope of Joseph's words about providence and reconciliation, and the language used for Pharaoh's famine policy.
 
+## Vayechi
+
+- **Primary reading.** [Genesis 47:28–50:26](https://www.sefaria.org/Genesis.47.28-50.26). [Genesis 45:4–11](https://www.sefaria.org/Genesis.45.4-11) is an earlier comparison for Joseph's account of the sale. [Exodus 13:19](https://www.sefaria.org/Exodus.13.19) and [Joshua 24:32](https://www.sefaria.org/Joshua.24.32) trace the fulfillment of Joseph's oath.
+- **Calendar.** December 26, 2026 / 16 Tevet 5787, Los Angeles/Diaspora. A single regular portion with [I Kings 2:1–12](https://www.sefaria.org/I_Kings.2.1-12) as haftarah. [Hebcal Diaspora](https://www.hebcal.com/sedrot/vayechi-20261226) · [Hebcal Israel](https://www.hebcal.com/sedrot/vayechi-20261226?i=on)
+- **Classical anchors.** [Rashi on Genesis 47:29](https://www.sefaria.org/Rashi_on_Genesis.47.29), [48:14](https://www.sefaria.org/Rashi_on_Genesis.48.14), [49:1](https://www.sefaria.org/Rashi_on_Genesis.49.1), and [50:19](https://www.sefaria.org/Rashi_on_Genesis.50.19), [Pesachim 56a](https://www.sefaria.org/Pesachim.56a), [Taanit 5b](https://www.sefaria.org/Taanit.5b), [Sotah 13a](https://www.sefaria.org/Sotah.13a), and [Rambam, Laws of the Recitation of the Shema 1:4](https://mechon-mamre.org/i/en/2101.htm).
+- **Media.** Three French and three English from the same six approved channels as Vayigash. Watch and oEmbed checks passed December 21, 2026. [Kaplan's exact-portion archive](https://www.youtube.com/watch?v=cOdl4RMG6Wo) is the Monday selection. Recheck for a current episode on Friday. Confirm spoken French in the HEVRATPINTO lesson and spoken English in the Sacks clip by listening.
+- **Narration and human review.** Review the Hebrew, the rendering of Genesis 48:14, the plain sense and aggadic readings of Genesis 49:1, and the scope of Joseph's words about reconciliation. Check pronunciation when listening to the audio.
+
 ## Verification Standard
 
 Each chapter should identify:

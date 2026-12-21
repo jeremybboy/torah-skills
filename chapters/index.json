@@ -88,5 +88,11 @@
       "coverage": "weekly spoken study",
       "narration": "Gradium narration"
     }
+  },
+  {
+    "slug": "vayechi",
+    "title": "Vayechi",
+    "path": "chapters/vayechi.md",
+    "status": "review"
   }
 ]
