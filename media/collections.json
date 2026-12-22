@@ -560,6 +560,68 @@
           "relation": "Rabbi Yosef Shusterman explores the encounter between Joseph and Judah through Chassidut and Kabbalah, alongside the chapter’s later interpretation."
         }
       ]
+    },
+    {
+      "slug": "vayechi",
+      "title": "Vayechi",
+      "compareWith": "vayigash",
+      "summary": "Three French and three English companions from the same six approved channels as Vayigash. The set covers narrative orientation, rabbinic interpretation, forgiveness, blessings across generations, and Chassidut. Watch and oEmbed metadata confirmed all six IDs, titles, channels and embeds on December 21, 2026. Caption or audio-track metadata supports four language labels. Confirm spoken French for the HEVRATPINTO lesson and spoken English for Rabbi Sacks by listening. Recheck on Friday for a current weekly Kaplan teaching.",
+      "videos": [
+        {
+          "youtubeId": "m6cpdUqFTFw",
+          "title": "Résumé de la Paracha VAYE'HI en IA - Bénédictions de Jacob, Ephraim devant Ménaché, Mort de Yaakov",
+          "channel": "Torah-Box",
+          "channelUrl": "https://www.youtube.com/@torahbox",
+          "language": "fr",
+          "format": "Résumé visuel avec illustrations IA — archive",
+          "relation": "Situe les bénédictions de Yaakov, les mains croisées sur Éphraïm et Ménaché et la fin de sa vie."
+        },
+        {
+          "youtubeId": "wpo1Fdgywr8",
+          "title": "« Yaakov n’est pas mort » – Paracha Vayehi par David Saada ",
+          "channel": "SHOFAR",
+          "channelUrl": "https://www.youtube.com/@SHOFAR_officiel",
+          "language": "fr",
+          "format": "Cours thématique court — archive",
+          "relation": "David Saada examine la formule rabbinique selon laquelle Yaakov n’est pas mort. Le cours accompagne la réflexion sur la transmission après la disparition du patriarche."
+        },
+        {
+          "youtubeId": "5eLD0WjMw6U",
+          "title": "Le pouvoir du Pardon",
+          "channel": "HEVRATPINTO",
+          "channelUrl": "https://www.youtube.com/@HEVRATPINTO",
+          "language": "fr",
+          "format": "Cours d’interprétation — archive",
+          "relation": "Ce cours de Vayehi sur le pardon prolonge l’étude de la crainte des frères et de la réponse de Yossef après la mort de Yaakov."
+        },
+        {
+          "youtubeId": "cOdl4RMG6Wo",
+          "title": "The Life of Yaakov - Vayechi (Rabbi Dovid Kaplan) (Weekly Parsha)",
+          "channel": "Ohr Somayach",
+          "channelUrl": "https://www.youtube.com/@OhrSomayach",
+          "language": "en",
+          "format": "Weekly teaching — archive",
+          "relation": "Rabbi Dovid Kaplan’s December 30, 2025 Vayechi teaching accompanies the chapter’s discussion of what Jacob leaves to his family."
+        },
+        {
+          "youtubeId": "9dMILHy7x0Q",
+          "title": "Covenant & Conversation | Vayechi | Rabbi Sacks",
+          "channel": "The Rabbi Sacks Legacy",
+          "channelUrl": "https://www.youtube.com/@rabbisacks",
+          "language": "en",
+          "format": "Philosophical teaching — archive",
+          "relation": "The publisher pairs this video with its English essay Grandparents, a perspective on Jacob's blessing of Ephraim and Manasseh."
+        },
+        {
+          "youtubeId": "lEJ21yOiO0Q",
+          "title": "Different Ways of Becoming One with G-d | Torah Or Vayechi",
+          "channel": "Rabbi Yosef Shusterman",
+          "channelUrl": "https://www.youtube.com/@bhchabad",
+          "language": "en",
+          "format": "Chassidic text study — archive",
+          "relation": "Rabbi Yosef Shusterman’s Daily Chassidus lesson links to a Vayechi Torah Or source sheet and offers a later layer of study."
+        }
+      ]
     }
   ]
 }
