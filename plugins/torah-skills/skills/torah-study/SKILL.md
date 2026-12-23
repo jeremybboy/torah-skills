@@ -18,7 +18,7 @@ Before producing or substantially editing any Torah study artifact, read `refere
 3. Anchor the work in primary text first, then classical sources, then later interpretation.
 4. Select three to five indispensable elements with primary references before selecting the five principal sugyot and five key verses. Preserve those elements in short adaptations.
 5. Keep source categories separate: Torah/Tanakh, Mishnah, Gemara/Talmud, Midrash, Rishonim, Halachah, Kabbalah, Chassidut, and modern application.
-6. Open full chapters with the mandatory Step 0 orientation and then the ten-step framework. For weekly short-form narration, follow the dedicated adapter in `references/output-adapters.md`.
+6. Open full chapters with the mandatory Step 0 orientation and then the ten-step framework. For weekly short-form narration, use the [dedicated adapter](references/output-adapters.md#short-form-weekly-narration) for the spiritual prelude, two Torah readings and text-driven kushya.
 7. End with a source baseline and any uncertainty that needs human review.
 
 ## Source Policy
