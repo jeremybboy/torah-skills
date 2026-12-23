@@ -39,6 +39,7 @@ Use this checklist before treating a chapter as publishable.
 
 - Check each indispensable element against the spoken script. Listen for recognizable events or practices, clear relationships and the full arc through the portion's ending.
 - Read aloud for natural pacing and transitions. A beginner can recount what happened and a returning listener can recognize this portion.
-- The deeper questions arise from the text, commentary is attributed, and the application follows the source discussion.
+- Check the [short-form narration adapter](../plugins/torah-skills/skills/torah-study/references/output-adapters.md#short-form-weekly-narration). The original spiritual prelude is specific to the portion, and the inspiration is sourced in the review notes.
+- Verify both Torah readings, the aliyah references and any translation or excerpt choices. Listen for the textual detail that gives rise to the main question. Check the recorded recap share and question position, and confirm that classical commentary is attributed and application follows the source discussion.
 - Listen to the generated recording and check Hebrew pronunciation and pauses. Confirm it reads the matching narration, that the MP3 plays, and that the duration and coverage in `chapters/index.json` describe it. Review all three together when replacing a recording.
 

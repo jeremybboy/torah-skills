@@ -55,7 +55,7 @@ Recommended review labels:
 
 ### Weekly narration method
 
-Follow the [short-form weekly narration adapter](plugins/torah-skills/skills/torah-study/references/output-adapters.md#short-form-weekly-narration) for editorial decisions. Aim for about three minutes or 300–360 spoken words within the 6,000-character limit.
+Follow the [short-form weekly narration adapter](plugins/torah-skills/skills/torah-study/references/output-adapters.md#short-form-weekly-narration) for editorial decisions. Aim for about three minutes or 300–360 spoken words within the 6,000-character limit. Put the sources of spiritual inspiration, verse and aliyah checks, and word counts in the chapter's source-register entry or the PR review notes. Keep the plain-text narration to spoken lines and supported pause cues.
 
 In the plain-text script, put `[pause 3.0]` on its own line after the main question and `[pause 1.1]` at up to two major transitions. Put spoken paragraphs on both sides of each cue.
 
