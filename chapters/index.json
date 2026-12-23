@@ -93,12 +93,6 @@
     "slug": "vayechi",
     "title": "Vayechi",
     "path": "chapters/vayechi.md",
-    "status": "review",
-    "audioPreview": {
-      "path": "media/audio/vayechi-gradium-preview.mp3",
-      "duration": "2:21",
-      "coverage": "weekly spoken study",
-      "narration": "Gradium narration"
-    }
+    "status": "review"
   }
 ]
