@@ -100,5 +100,11 @@
       "coverage": "weekly spoken study",
       "narration": "Gradium narration"
     }
+  },
+  {
+    "slug": "shemot",
+    "title": "Shemot",
+    "path": "chapters/shemot.md",
+    "status": "review"
   }
 ]
