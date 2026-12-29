@@ -100,5 +100,17 @@
       "coverage": "weekly spoken study",
       "narration": "Gradium narration"
     }
+  },
+  {
+    "slug": "shemot",
+    "title": "Shemot",
+    "path": "chapters/shemot.md",
+    "status": "review",
+    "audioPreview": {
+      "path": "media/audio/shemot-gradium-preview.mp3",
+      "duration": "2:27",
+      "coverage": "weekly spoken study",
+      "narration": "Gradium narration"
+    }
   }
 ]

@@ -622,6 +622,68 @@
           "relation": "Rabbi Yosef Shusterman’s Torah Or lesson takes Judah’s vine and wine imagery in Genesis 49:11 as a starting point for later Chassidic interpretation."
         }
       ]
+    },
+    {
+      "slug": "shemot",
+      "title": "Shemot",
+      "compareWith": "vayechi",
+      "summary": "Three French and three English companions from the same six approved channels as Vayechi. Compared with Vayechi’s family blessings and legacy, this set moves from narrative orientation to women’s leadership, divine naming, the demands of leadership, and Chassidic study of exile. Watch and oEmbed metadata confirmed all six IDs, titles, channels, and embeds on December 28, 2026. Captions support five language labels. The Sacks clip links to the publisher’s English teaching, and its spoken English remains a listening check.",
+      "videos": [
+        {
+          "youtubeId": "lC7HKDqdBH0",
+          "title": "La Paracha en 1 minute : Chemot (Binyamin Benhamou)",
+          "channel": "Torah-Box",
+          "channelUrl": "https://www.youtube.com/@torahbox",
+          "language": "fr",
+          "format": "Résumé narratif en une minute — archive",
+          "relation": "Donne les repères du récit avant de lire la montée du nouveau Pharaon et l’appel de Moché."
+        },
+        {
+          "youtubeId": "Dgw0WWsqzI0",
+          "title": "Courage et compassion: Le leadership féminin. Paracha Chemot par Mira Neshama (5min)",
+          "channel": "SHOFAR",
+          "channelUrl": "https://www.youtube.com/@SHOFAR_officiel",
+          "language": "fr",
+          "format": "Réflexion sur le leadership — archive",
+          "relation": "La réflexion de Mira Neshama sur le courage et la compassion accompagne l’étude du rôle des femmes, des sages-femmes au sauvetage de Moché."
+        },
+        {
+          "youtubeId": "67QUGqZDJ_A",
+          "title": "Exister, c'est avoir le Nom d'Hachem en soi",
+          "channel": "HEVRATPINTO",
+          "channelUrl": "https://www.youtube.com/@HEVRATPINTO",
+          "language": "fr",
+          "format": "Cours thématique — archive",
+          "relation": "La réflexion sur le Nom divin accompagne la question de Moché en Exode 3:13 et la réponse qu’il reçoit au buisson."
+        },
+        {
+          "youtubeId": "1mk2nxL_4RY",
+          "title": "What Happened Will Happen Again – Parashat Shemos (Rabbi Dovid Kaplan)",
+          "channel": "Ohr Somayach",
+          "channelUrl": "https://www.youtube.com/@OhrSomayach",
+          "language": "en",
+          "format": "Weekly teaching — December 27, 2026",
+          "relation": "Rabbi Dovid Kaplan’s current Shemos teaching on recurrence accompanies the chapter’s comparison of generations and its reading of the first encounter with Pharaoh."
+        },
+        {
+          "youtubeId": "NwFUmKiScxc",
+          "title": "Covenant & Conversation | Shemot | Rabbi Sacks",
+          "channel": "The Rabbi Sacks Legacy",
+          "channelUrl": "https://www.youtube.com/@rabbisacks",
+          "language": "en",
+          "format": "Philosophical teaching — archive",
+          "relation": "The publisher pairs the clip with The Challenge of Jewish Leadership. Use it alongside the study of Moses’s commission and the response of the Israelite foremen."
+        },
+        {
+          "youtubeId": "Atun8Te7OYA",
+          "title": "Torah Or Shemot: Why Were The Jews Sent Into Exile, Class #1:,",
+          "channel": "Rabbi Yosef Shusterman",
+          "channelUrl": "https://www.youtube.com/@bhchabad",
+          "language": "en",
+          "format": "Chassidic text study — archive",
+          "relation": "Rabbi Yosef Shusterman studies Torah Or on exile, a later interpretive companion to the narrative about the descent into Egyptian servitude."
+        }
+      ]
     }
   ]
 }
